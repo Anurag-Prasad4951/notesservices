@@ -1,0 +1,16 @@
+services:
+
+  user-service:
+    build: ./user-service
+    ports:
+      - "3001:3001"
+
+  notes-service:
+    build: ./notes-service
+    ports:
+      - "3002:3002"
+
+  notification-service:
+    build: ./notification-service
+    ports:
+      - "3003:3003"
